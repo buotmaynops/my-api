@@ -4,7 +4,7 @@ const { add } = require('./logic');
 const app = express();
 
 app.get('/', (req, res) => {
-  res.json({ message: 'Hello from my API!' }); // change this during the demo
+  res.json({ message: "Hello, it's updated!" });
 });
 
 app.get('/health', (req, res) => {
